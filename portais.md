@@ -33,3 +33,4 @@ poder360.com.br, cnnbrasil.com.br, folha.uol.com.br, estadao.com.br, oglobo.glob
 
 ## Descobertos pela varredura (acrescentados automaticamente)
 <!-- formato: - dominio.com.br — nome do veículo — cidade/região — descoberto em AAAA-MM-DD — onde apareceu -->
+- pontofinal.com.br — Ponto Final — Penedo/Baixo São Francisco — descoberto em 2026-12-13 — busca aberta (matéria de 20/08/2026 sobre Guilherme Lopes)
