@@ -1,23 +1,207 @@
 {
  "glm": 1,
- "origem": "Varredura de 16/12/2026",
- "data": "2026-12-16",
+ "origem": "Varredura de 17/12/2026",
+ "data": "2026-12-17",
  "itens": [
-  {"tipo": "clipping", "data": "2026-12-15", "veiculo": "Aqui Acontece", "titulo": "Guilherme Lopes recebe diploma de deputado estadual nesta quinta-feira em Maceió", "link": "https://aquiacontece.com.br/guilherme-lopes-recebe-diploma-de-deputado-estadual-nesta-quinta-feira-em-maceio/", "tom": "positivo", "tipo_veiculo": "familia", "resumo": "Anuncia a diplomação de Guilherme pelo TRE-AL na quinta (17/12), às 16h, no auditório do Cesmac, em Maceió, e destaca a volta de Penedo à ALE após 40 anos. Sem erros factuais. Achada pelo Alerta do Google."},
-  {"tipo": "clipping", "data": "2026-12-15", "veiculo": "Ponto Final", "titulo": "Guilherme Lopes será diplomado deputado estadual e levará representação de Penedo à Assembleia Legislativa", "link": "https://pontofinal.com.br/guilherme-lopes-sera-diplomado-deputado-estadual-e-levara-representacao-de-penedo-a-assembleia-legislativa/", "tom": "positivo", "tipo_veiculo": "portal", "resumo": "Mesma pauta da diplomação em 17/12 no Cesmac; cita saúde, infraestrutura, educação e desenvolvimento do Baixo São Francisco como pautas do mandato. Sem erros factuais."},
-  {"tipo": "clipping", "data": "2026-12-15", "veiculo": "Correio do Povo Penedo", "titulo": "Guilherme Lopes e a responsabilidade de resgatar 40 anos de protagonismo perdido por Penedo", "link": "https://correiodopovo-al.com.br/noticia/2026/12/15/guilherme-lopes-e-a-responsabilidade-de-resgatar-40-anos-de-protagonismo-perdido-por-penedo", "tom": "positivo", "tipo_veiculo": "blog", "resumo": "Coluna do Professor Raul Rodrigues: Penedo perdeu peso na ALE por cerca de 40 anos e Guilherme tem a chance de resgatá-lo; credita o mandato a Ronaldo Lopes e à passagem pela SEMS e Sesau, com alertas sobre 'ponto cego'. Cita o avô só como 'Hélio Lopes'."},
-  {"tipo": "clipping", "data": "2026-12-14", "veiculo": "Correio do Povo Penedo", "titulo": "Na política, quem tem números comanda", "link": "https://correiodopovo-al.com.br/noticia/2026/12/14/na-politica-quem-tem-numeros-comanda", "tom": "positivo", "tipo_veiculo": "blog", "resumo": "Coluna opinativa: Ronaldo e Guilherme Lopes consolidam força com a maioria na Câmara de Penedo, e a eleição da Mesa Diretora reflete essa maioria; não cita vereadores nem resultado. Chama Guilherme de 'deputado estadual' sem 'eleito'. Achada pelo Alerta do Google."},
-  {"tipo": "clipping", "data": "2026-12-09", "veiculo": "Maceió Notícias", "titulo": "TRE-AL realiza diplomação de 40 eleitos em Alagoas no dia 17 de dezembro", "link": "https://www.maceionoticias.com/noticia/tre-al-realiza-diplomacao-de-40-eleitos-em-alagoas-no-dia-17-de-dezembro", "tom": "neutro", "tipo_veiculo": "portal", "resumo": "Matéria baseada na Ascom do TRE-AL sobre a diplomação; lista 'Guilherme Lopes (MDB)' entre os 27 deputados estaduais eleitos. Achado atrasado (publicada em 9/12)."},
-  {"tipo": "clipping", "data": "2026-12-08", "veiculo": "O Paraná News", "titulo": "Vídeos de Guilherme Lopes ganham repercussão e mostram sua presença nas cidades alagoanas", "link": "https://www.oparanews.com.br/index.php/2026/12/08/videos-de-guilherme-lopes-ganham-repercussao-e-mostram-sua-presenca-nas-cidades-alagoanas/", "tom": "positivo", "tipo_veiculo": "portal", "resumo": "Rota da Gratidão: vídeos no Instagram; destaque para Quebrangulo, terra de Graciliano Ramos, e o reencontro com o vereador Marcelo Cabral."},
-  {"tipo": "clipping", "data": "2026-12-08", "veiculo": "Aqui Acontece", "titulo": "Vídeos de Guilherme Lopes ganham repercussão e mostram sua presença nas cidades alagoanas", "link": "https://aquiacontece.com.br/videos-de-guilherme-lopes-ganham-repercussao-e-mostram-sua-presenca-nas-cidades-alagoanas/", "tom": "positivo", "tipo_veiculo": "familia", "resumo": "Mesma matéria da Rota da Gratidão (Quebrangulo, Marcelo Cabral)."},
-  {"tipo": "clipping", "data": "2026-12-07", "veiculo": "Correio do Povo Penedo", "titulo": "JAL é a Mesa Diretora da CVP segundo RL", "link": "https://correiodopovopenedo.com.br/noticia/2026/12/07/jal-e-a-mesa-diretora-da-cvp-segundo-rl", "tom": "neutro", "tipo_veiculo": "blog", "resumo": "Nota em tom de enigma sobre a eleição da Mesa Diretora da Câmara de Penedo (biênio 2027/2028): diz que a composição já está definida e que Ronaldo Lopes e Guilherme Lopes farão o anúncio após conversar com os vereadores. Achada pelo Alerta do Google."},
-  {"tipo": "clipping", "data": "2026-12-04", "veiculo": "Boa Informação", "titulo": "Comissão técnica e MP Eleitoral recomendam aprovação das contas de Guilherme Lopes", "link": "https://boainformacao.com.br/2026/12/comissao-tecnica-e-mp-eleitoral-recomendam-aprovacao-das-contas-de-guilherme-lopes/", "tom": "positivo", "tipo_veiculo": "portal", "resumo": "Parecer complementar de 28/11 corrigiu erro de cálculo; comissão e MP Eleitoral recomendam aprovação com ressalvas, sem devolução de recursos."},
-  {"tipo": "clipping", "data": "2026-12-04", "veiculo": "Correio do Povo Penedo", "titulo": "TRE-AL reconhece erro de R$ 152 mil e recomenda aprovar contas de Guilherme Lopes", "link": "https://correiodopovopenedo.com.br/noticia/2026/12/04/tre-al-reconhece-erro-de-r-152-mil-e-recomenda-aprovar-contas-de-guilherme-lopes", "tom": "positivo", "tipo_veiculo": "portal", "resumo": "Procuradoria Regional Eleitoral também opinou pela aprovação sem devolução ao Tesouro."},
-  {"tipo": "clipping", "data": "2026-12-04", "veiculo": "O Paraná News", "titulo": "TRE-AL aprova por unanimidade contas de campanha de Guilherme Lopes", "link": "https://www.oparanews.com.br/index.php/2026/12/04/tre-al-aprova-por-unanimidade-contas-de-campanha-de-guilherme-lopes/", "tom": "positivo", "tipo_veiculo": "portal", "resumo": "Julgamento em 3/12: desembargadores seguiram a relatora Adriana Carla Feitosa Martins e aprovaram as contas por unanimidade, confirmando o erro de cálculo da comissão técnica."},
-  {"tipo": "clipping", "data": "2026-12-03", "veiculo": "Correio do Povo Penedo", "titulo": "Do pós-eleição o mais comum é a aprovação das contas com ressalvas", "link": "https://correiodopovopenedo.com.br/noticia/2026/12/03/do-pos-eleicao-o-mais-comum-e-a-aprovacao-das-contas-com-ressalvas", "tom": "positivo", "tipo_veiculo": "blog", "resumo": "Texto opinativo: recomendação de desaprovação é etapa normal e não implica perda de mandato; diz que as pendências de Guilherme já foram sanadas pelo setor contábil do partido."},
-  {"tipo": "clipping", "data": "2026-12-03", "veiculo": "BR104", "titulo": "TRE-AL reconhece erro de R$ 152 mil e recomenda aprovar contas de Guilherme Lopes", "link": "https://www.br104.com.br/alagoas/politica/tre-al-reconhece-erro-152-mil-aprova-com-ressalvas-contas-guilherme-lopes", "tom": "positivo", "tipo_veiculo": "portal", "resumo": "Comissão de Exame de Contas reconheceu erro material de R$ 152.570 e passou a recomendar aprovação com ressalvas."},
-  {"tipo": "clipping", "data": "2026-12-03", "veiculo": "Diário Penedense", "titulo": "TRE-AL reconhece erro de R$ 152 mil e recomenda aprovar contas de Guilherme Lopes", "link": "https://diariopenedense.com.br/2026/12/tre-al-reconhece-erro-de-r-152-mil-e-recomenda-aprovar-contas-de-guilherme-lopes/", "tom": "positivo", "tipo_veiculo": "portal", "resumo": "Mesmo veículo que noticiou a recomendação de desaprovação publicou a correção do parecer técnico."},
-  {"tipo": "clipping", "data": "2026-12-02", "veiculo": "BR104", "titulo": "TRE-AL recomenda desaprovação das contas de quatro deputados estaduais eleitos em Alagoas", "link": "https://www.br104.com.br/alagoas/politica/tre-al-area-tecnica-desaprovacao-contas-quatro-deputados-estaduais-eleitos", "tom": "negativo", "tipo_veiculo": "portal", "resumo": "Área técnica do TRE-AL recomendou desaprovar as contas de Guilherme, Cícero Cavalcante, Henrique Chicão e Rose Davino. Parecer opinativo, sem valor de devolução confirmado para Guilherme."},
-  {"tipo": "clipping", "data": "2026-12-02", "veiculo": "Diário Penedense", "titulo": "Contas de campanha de Guilherme Lopes recebem recomendação de desaprovação pelo TRE-AL", "link": "https://diariopenedense.com.br/2026/12/alagoas-contas-de-campanha-de-guilherme-lopes-recebem-recomendacao-de-desaprovacao-pelo-tre-al/", "tom": "negativo", "tipo_veiculo": "portal", "resumo": "Repercute o levantamento do BR104 sobre o parecer técnico do TRE-AL. Ressalta que não é decisão definitiva."}
+  {
+   "tipo": "clipping",
+   "data": "2026-12-16",
+   "veiculo": "GazetaWeb",
+   "titulo": "Deputado estadual eleito Guilherme Lopes recebe título de Cidadão Honorário de Piaçabuçu",
+   "link": "https://www.gazetaweb.com/noticias/geral/deputado-estadual-eleito-guilherme-lopes-recebe-titulo-de-cidadao-honorario-de-piacabucu-965777",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Texto da assessoria sobre o título de Cidadão Honorário de Piaçabuçu (16/12, 15h, Fórum da Comarca), junto com o pai, Ronaldo Lopes; lembra os títulos de Igreja Nova e São Miguel dos Campos. Sem erro factual (só falha de modelo 'há XX semanas' na data)."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-16",
+   "veiculo": "Já é Notícia",
+   "titulo": "Deputado estadual eleito Guilherme Lopes recebe título de Cidadão Honorário de Piaçabuçu",
+   "link": "https://www.jaenoticia.com.br/noticias/2026/12/16/154501-deputado-estadual-eleito-guilherme-lopes-recebe-titulo-de-cidadao-honorario-de-piacabucu",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Mesmo texto da assessoria sobre o título de Piaçabuçu concedido a Guilherme e ao pai, Ronaldo Lopes. Sem erros factuais."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-16",
+   "veiculo": "Boa Informação",
+   "titulo": "Deputado estadual eleito Guilherme Lopes recebe título de Cidadão Honorário de Piaçabuçu",
+   "link": "https://boainformacao.com.br/2026/12/deputado-estadual-eleito-guilherme-lopes-recebe-titulo-de-cidadao-honorario-de-piacabucu/",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Mesma pauta do título de Piaçabuçu (pai e filho na mesma cerimônia). Sem erros factuais."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-16",
+   "veiculo": "Correio do Povo Penedo",
+   "titulo": "Deputado estadual eleito Guilherme Lopes recebe título de Cidadão Honorário de Piaçabuçu",
+   "link": "https://correiodopovo-al.com.br/noticia/2026/12/16/deputado-estadual-eleito-guilherme-lopes-recebe-titulo-de-cidadao-honorario-de-piacabucu",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Mesmo texto da assessoria sobre o título de Piaçabuçu. Sem erros factuais. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-15",
+   "veiculo": "Aqui Acontece",
+   "titulo": "Guilherme Lopes recebe diploma de deputado estadual nesta quinta-feira em Maceió",
+   "link": "https://aquiacontece.com.br/guilherme-lopes-recebe-diploma-de-deputado-estadual-nesta-quinta-feira-em-maceio/",
+   "tom": "positivo",
+   "tipo_veiculo": "familia",
+   "resumo": "Anuncia a diplomação de Guilherme pelo TRE-AL na quinta (17/12), às 16h, no auditório do Cesmac, em Maceió, e destaca a volta de Penedo à ALE após 40 anos. Sem erros factuais. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-15",
+   "veiculo": "Ponto Final",
+   "titulo": "Guilherme Lopes será diplomado deputado estadual e levará representação de Penedo à Assembleia Legislativa",
+   "link": "https://pontofinal.com.br/guilherme-lopes-sera-diplomado-deputado-estadual-e-levara-representacao-de-penedo-a-assembleia-legislativa/",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Mesma pauta da diplomação em 17/12 no Cesmac; cita saúde, infraestrutura, educação e desenvolvimento do Baixo São Francisco como pautas do mandato. Sem erros factuais."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-15",
+   "veiculo": "Correio do Povo Penedo",
+   "titulo": "Guilherme Lopes e a responsabilidade de resgatar 40 anos de protagonismo perdido por Penedo",
+   "link": "https://correiodopovo-al.com.br/noticia/2026/12/15/guilherme-lopes-e-a-responsabilidade-de-resgatar-40-anos-de-protagonismo-perdido-por-penedo",
+   "tom": "positivo",
+   "tipo_veiculo": "blog",
+   "resumo": "Coluna do Professor Raul Rodrigues: Penedo perdeu peso na ALE por cerca de 40 anos e Guilherme tem a chance de resgatá-lo; credita o mandato a Ronaldo Lopes e à passagem pela SEMS e Sesau, com alertas sobre 'ponto cego'. Cita o avô só como 'Hélio Lopes'."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-14",
+   "veiculo": "Correio do Povo Penedo",
+   "titulo": "Na política, quem tem números comanda",
+   "link": "https://correiodopovo-al.com.br/noticia/2026/12/14/na-politica-quem-tem-numeros-comanda",
+   "tom": "positivo",
+   "tipo_veiculo": "blog",
+   "resumo": "Coluna opinativa: Ronaldo e Guilherme Lopes consolidam força com a maioria na Câmara de Penedo, e a eleição da Mesa Diretora reflete essa maioria; não cita vereadores nem resultado. Chama Guilherme de 'deputado estadual' sem 'eleito'. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-09",
+   "veiculo": "Maceió Notícias",
+   "titulo": "TRE-AL realiza diplomação de 40 eleitos em Alagoas no dia 17 de dezembro",
+   "link": "https://www.maceionoticias.com/noticia/tre-al-realiza-diplomacao-de-40-eleitos-em-alagoas-no-dia-17-de-dezembro",
+   "tom": "neutro",
+   "tipo_veiculo": "portal",
+   "resumo": "Matéria baseada na Ascom do TRE-AL sobre a diplomação; lista 'Guilherme Lopes (MDB)' entre os 27 deputados estaduais eleitos. Achado atrasado (publicada em 9/12)."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-08",
+   "veiculo": "O Paraná News",
+   "titulo": "Vídeos de Guilherme Lopes ganham repercussão e mostram sua presença nas cidades alagoanas",
+   "link": "https://www.oparanews.com.br/index.php/2026/12/08/videos-de-guilherme-lopes-ganham-repercussao-e-mostram-sua-presenca-nas-cidades-alagoanas/",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Rota da Gratidão: vídeos no Instagram; destaque para Quebrangulo, terra de Graciliano Ramos, e o reencontro com o vereador Marcelo Cabral."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-08",
+   "veiculo": "Aqui Acontece",
+   "titulo": "Vídeos de Guilherme Lopes ganham repercussão e mostram sua presença nas cidades alagoanas",
+   "link": "https://aquiacontece.com.br/videos-de-guilherme-lopes-ganham-repercussao-e-mostram-sua-presenca-nas-cidades-alagoanas/",
+   "tom": "positivo",
+   "tipo_veiculo": "familia",
+   "resumo": "Mesma matéria da Rota da Gratidão (Quebrangulo, Marcelo Cabral)."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-07",
+   "veiculo": "Correio do Povo Penedo",
+   "titulo": "JAL é a Mesa Diretora da CVP segundo RL",
+   "link": "https://correiodopovopenedo.com.br/noticia/2026/12/07/jal-e-a-mesa-diretora-da-cvp-segundo-rl",
+   "tom": "neutro",
+   "tipo_veiculo": "blog",
+   "resumo": "Nota em tom de enigma sobre a eleição da Mesa Diretora da Câmara de Penedo (biênio 2027/2028): diz que a composição já está definida e que Ronaldo Lopes e Guilherme Lopes farão o anúncio após conversar com os vereadores. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-04",
+   "veiculo": "Boa Informação",
+   "titulo": "Comissão técnica e MP Eleitoral recomendam aprovação das contas de Guilherme Lopes",
+   "link": "https://boainformacao.com.br/2026/12/comissao-tecnica-e-mp-eleitoral-recomendam-aprovacao-das-contas-de-guilherme-lopes/",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Parecer complementar de 28/11 corrigiu erro de cálculo; comissão e MP Eleitoral recomendam aprovação com ressalvas, sem devolução de recursos."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-04",
+   "veiculo": "Correio do Povo Penedo",
+   "titulo": "TRE-AL reconhece erro de R$ 152 mil e recomenda aprovar contas de Guilherme Lopes",
+   "link": "https://correiodopovopenedo.com.br/noticia/2026/12/04/tre-al-reconhece-erro-de-r-152-mil-e-recomenda-aprovar-contas-de-guilherme-lopes",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Procuradoria Regional Eleitoral também opinou pela aprovação sem devolução ao Tesouro."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-04",
+   "veiculo": "O Paraná News",
+   "titulo": "TRE-AL aprova por unanimidade contas de campanha de Guilherme Lopes",
+   "link": "https://www.oparanews.com.br/index.php/2026/12/04/tre-al-aprova-por-unanimidade-contas-de-campanha-de-guilherme-lopes/",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Julgamento em 3/12: desembargadores seguiram a relatora Adriana Carla Feitosa Martins e aprovaram as contas por unanimidade, confirmando o erro de cálculo da comissão técnica."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-03",
+   "veiculo": "Correio do Povo Penedo",
+   "titulo": "Do pós-eleição o mais comum é a aprovação das contas com ressalvas",
+   "link": "https://correiodopovopenedo.com.br/noticia/2026/12/03/do-pos-eleicao-o-mais-comum-e-a-aprovacao-das-contas-com-ressalvas",
+   "tom": "positivo",
+   "tipo_veiculo": "blog",
+   "resumo": "Texto opinativo: recomendação de desaprovação é etapa normal e não implica perda de mandato; diz que as pendências de Guilherme já foram sanadas pelo setor contábil do partido."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-03",
+   "veiculo": "BR104",
+   "titulo": "TRE-AL reconhece erro de R$ 152 mil e recomenda aprovar contas de Guilherme Lopes",
+   "link": "https://www.br104.com.br/alagoas/politica/tre-al-reconhece-erro-152-mil-aprova-com-ressalvas-contas-guilherme-lopes",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Comissão de Exame de Contas reconheceu erro material de R$ 152.570 e passou a recomendar aprovação com ressalvas."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-03",
+   "veiculo": "Diário Penedense",
+   "titulo": "TRE-AL reconhece erro de R$ 152 mil e recomenda aprovar contas de Guilherme Lopes",
+   "link": "https://diariopenedense.com.br/2026/12/tre-al-reconhece-erro-de-r-152-mil-e-recomenda-aprovar-contas-de-guilherme-lopes/",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Mesmo veículo que noticiou a recomendação de desaprovação publicou a correção do parecer técnico."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-02",
+   "veiculo": "BR104",
+   "titulo": "TRE-AL recomenda desaprovação das contas de quatro deputados estaduais eleitos em Alagoas",
+   "link": "https://www.br104.com.br/alagoas/politica/tre-al-area-tecnica-desaprovacao-contas-quatro-deputados-estaduais-eleitos",
+   "tom": "negativo",
+   "tipo_veiculo": "portal",
+   "resumo": "Área técnica do TRE-AL recomendou desaprovar as contas de Guilherme, Cícero Cavalcante, Henrique Chicão e Rose Davino. Parecer opinativo, sem valor de devolução confirmado para Guilherme."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-02",
+   "veiculo": "Diário Penedense",
+   "titulo": "Contas de campanha de Guilherme Lopes recebem recomendação de desaprovação pelo TRE-AL",
+   "link": "https://diariopenedense.com.br/2026/12/alagoas-contas-de-campanha-de-guilherme-lopes-recebem-recomendacao-de-desaprovacao-pelo-tre-al/",
+   "tom": "negativo",
+   "tipo_veiculo": "portal",
+   "resumo": "Repercute o levantamento do BR104 sobre o parecer técnico do TRE-AL. Ressalta que não é decisão definitiva."
+  }
  ]
 }
