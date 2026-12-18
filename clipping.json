@@ -1,8 +1,58 @@
 {
  "glm": 1,
- "origem": "Varredura de 17/12/2026",
- "data": "2026-12-17",
+ "origem": "Varredura de 18/12/2026",
+ "data": "2026-12-18",
  "itens": [
+  {
+   "tipo": "clipping",
+   "data": "2026-12-17",
+   "veiculo": "Aqui Acontece",
+   "titulo": "Guilherme Lopes recebe diploma de deputado estadual e marca retorno de Penedo à Assembleia após 40 anos",
+   "link": "https://aquiacontece.com.br/guilherme-lopes-recebe-diploma-de-deputado-estadual-e-marca-retorno-de-penedo-a-assembleia-apos-40-anos/",
+   "tom": "positivo",
+   "tipo_veiculo": "familia",
+   "resumo": "Guilherme recebeu o diploma do TRE-AL no Cesmac, em Maceió, ao lado do pai, o prefeito Ronaldo Lopes; o texto destaca a volta de Penedo à ALE após 40 anos. Sem erros factuais. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-17",
+   "veiculo": "Diário Penedense",
+   "titulo": "Ex- Secretário Executivo de Saúde de Alagoas, Guilherme Lopes é diplomado como deputado estadual em Maceió",
+   "link": "https://diariopenedense.com.br/2026/12/a-diplomacao-ocorreu-nesta-quinta-feira-17-e-voce-pode-conferir-os-detalhes-confirmados-e-em-seguida-uma-sugestao-de-nota-jornalistica-pronta-para-publicacao/",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Diplomação com Ronaldo Lopes presente; cita 38.629 votos, posse em 1º/2/2027 e a volta de Penedo à ALE após cerca de 40 anos. Sem erro factual, mas o subtítulo e o endereço ficaram com um texto de rascunho ('sugestão de nota jornalística pronta para publicação')."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-17",
+   "veiculo": "Já é Notícia",
+   "titulo": "Saiba quem são os 44 políticos eleitos por Alagoas que foram diplomados nesta quinta-feira, 17",
+   "link": "https://www.jaenoticia.com.br/blogs/2026/12/17/10320-saiba-quem-sao-os-44-politicos-eleitos-por-alagoas-que-foram-diplomados-nesta-quinta-feira-17",
+   "tom": "neutro",
+   "tipo_veiculo": "blog",
+   "resumo": "Blog Política em Pauta lista os diplomados pelo TRE-AL; Guilherme aparece na bancada de 15 nomes do MDB. Sem erro sobre ele. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-16",
+   "veiculo": "Gazeta de Alagoas",
+   "titulo": "Diplomação dos eleitos coloca governabilidade e alianças no radar",
+   "link": "https://www.gazetadealagoas.com.br/politica/965801/diplomacao-dos-eleitos-coloca-governabilidade-e-aliancas-no-radar",
+   "tom": "neutro",
+   "tipo_veiculo": "portal",
+   "resumo": "Prévia da diplomação com foco na relação entre os eleitos e o governo JHC; 'Guilherme Lopes (MDB)' aparece só na lista de deputados estaduais. Publicada às 23h50 de 16/12. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-16",
+   "veiculo": "Repórter Nordeste",
+   "titulo": "Deputado estadual eleito Guilherme Lopes recebe título de Cidadão Honorário de Piaçabuçu",
+   "link": "https://reporternordeste.com.br/deputado-estadual-eleito-guilherme-lopes-recebe-titulo-de-cidadao-honorario-de-piacabucu/",
+   "tom": "positivo",
+   "tipo_veiculo": "portal",
+   "resumo": "Texto da assessoria sobre o título de Piaçabuçu, junto com o pai, Ronaldo Lopes; lembra os títulos de Igreja Nova e São Miguel dos Campos. Sem erros factuais. Achado atrasado."
+  },
   {
    "tipo": "clipping",
    "data": "2026-12-16",
