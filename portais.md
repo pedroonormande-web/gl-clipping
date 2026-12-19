@@ -38,3 +38,6 @@ poder360.com.br, cnnbrasil.com.br, folha.uol.com.br, estadao.com.br, oglobo.glob
 - gazetadealagoas.com.br — Gazeta de Alagoas — Maceió — descoberto em 2026-12-16 — Alerta do Google "Assembleia Legislativa de Alagoas" (site do jornal listado sem site no Bloco 1)
 - openedanoticias.com — Openeda Notícias — Penedo/Baixo São Francisco — descoberto em 2026-12-18 — busca aberta (matéria de 14/10/2026 sobre Guilherme Lopes)
 - nn1.com.br — NN1 — Arapiraca/Agreste — descoberto em 2026-12-18 — busca aberta (saúde de Alagoas na transição de governo, 16/12/2026)
+- fanf1.com.br — Fan F1 — Aracaju/Sergipe (cobre a ponte Penedo–Neópolis) — descoberto em 2026-12-19 — busca aberta (obras da ponte, 29/09/2026)
+- portalalagoana.com.br — Portal Alagoana — Santana do Ipanema/Sertão — descoberto em 2026-12-19 — busca aberta (obras no Baixo São Francisco, 23/05/2026)
+- arnewsnoticias.com — AR News — Maceió — descoberto em 2026-12-19 — busca aberta (saúde de Alagoas e HGE, 12/2026)
