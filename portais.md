@@ -40,3 +40,5 @@ poder360.com.br, cnnbrasil.com.br, folha.uol.com.br, estadao.com.br, oglobo.glob
 - nn1.com.br — NN1 — Arapiraca/Agreste — descoberto em 2026-12-18 — busca aberta (saúde de Alagoas na transição de governo, 16/12/2026)
 - portalalagoana.com.br — Portal Alagoana — Santana do Ipanema/Sertão — descoberto em 2026-12-19 — busca aberta (obras no Baixo São Francisco, 23/05/2026)
 - arnewsnoticias.com — AR News — Maceió — descoberto em 2026-12-19 — busca aberta (saúde de Alagoas e HGE, 12/2026)
+- nttv.com.br — Portal NTTV — São Miguel dos Campos — descoberto em 2026-12-20 — busca aberta (lista dos diplomados com Guilherme Lopes, 18/12/2026)
+- sertao142.com.br — Sertão 142 — Delmiro Gouveia/Alto Sertão — descoberto em 2026-12-20 — busca aberta (lista dos deputados eleitos, 2026; veículo listado sem site no Bloco 4)
