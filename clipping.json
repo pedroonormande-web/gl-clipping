@@ -1,8 +1,28 @@
 {
  "glm": 1,
- "origem": "Varredura de 19/12/2026",
- "data": "2026-12-19",
+ "origem": "Varredura de 20/12/2026",
+ "data": "2026-12-20",
  "itens": [
+  {
+   "tipo": "clipping",
+   "data": "2026-12-18",
+   "veiculo": "GazetaWeb – Blog do Edivaldo Júnior",
+   "titulo": "Do primeiro ao nono mandato: o perfil dos diplomados em Alagoas",
+   "link": "https://www.gazetaweb.com/blogs/edivaldo-junior/do-primeiro-ao-nono-mandato-o-perfil-dos-diplomados-em-alagoas-966140",
+   "tom": "neutro",
+   "tipo_veiculo": "blog",
+   "resumo": "Perfil dos diplomados por número de mandatos; Guilherme Lopes é citado só na lista de deputados estaduais de 1º mandato. Sem erro sobre ele. Achado atrasado."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-18",
+   "veiculo": "Portal NTTV",
+   "titulo": "Justiça Eleitoral diploma 44 políticos eleitos em Alagoas para os próximos mandatos",
+   "link": "https://www.nttv.com.br/noticia/5541/sao-miguel-dos-campos/alagoas/justica-eleitoral-diploma-44-politicos-eleitos-em-alagoas-para-os-proximos-mandatos.html",
+   "tom": "neutro",
+   "tipo_veiculo": "portal",
+   "resumo": "Portal de São Miguel dos Campos lista os 44 diplomados pelo TRE-AL; Guilherme Lopes aparece entre os 15 deputados estaduais do MDB. Sem erro sobre ele. Achado atrasado."
+  },
   {
    "tipo": "clipping",
    "data": "2026-12-18",
