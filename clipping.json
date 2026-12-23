@@ -1,8 +1,28 @@
 {
  "glm": 1,
- "origem": "Varredura de 22/12/2026",
- "data": "2026-12-22",
+ "origem": "Varredura de 23/12/2026",
+ "data": "2026-12-23",
  "itens": [
+  {
+   "tipo": "clipping",
+   "data": "2026-12-22",
+   "veiculo": "Assembleia Legislativa de Alagoas",
+   "titulo": "Artistas que cantam a identidade nordestina são homenageados pelo Parlamento alagoano",
+   "link": "https://www.al.al.leg.br/comunicacao/noticias/artistas-que-cantam-a-identidade-nordestina-sao-homenageados-pelo-parlamento-alagoano",
+   "tom": "neutro",
+   "tipo_veiculo": "oficial",
+   "resumo": "Sessão solene proposta por Galba Novaes deu o título de Cidadão Honorário a Jorge de Altinho e a Comenda Lêdo Ivo a Flávio Leandro e Petrúcio Amorim; Guilherme é citado como 'deputado eleito' entre os presentes. Sem erro factual. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-22",
+   "veiculo": "Tribuna do Sertão",
+   "titulo": "Assembleia de Alagoas homenageia artistas que celebram a identidade nordestina na música",
+   "link": "https://www.tribunadosertao.com.br/alagoas/2026/12/22/1051474-assembleia-de-alagoas-homenageia-artistas-que-celebram-a-identidade-nordestina-na-musica",
+   "tom": "neutro",
+   "tipo_veiculo": "portal",
+   "resumo": "Mesmo texto da ALE sobre a homenagem a Jorge de Altinho, Flávio Leandro e Petrúcio Amorim; Guilherme aparece como 'deputado eleito' na lista de presentes. Sem erro factual."
+  },
   {
    "tipo": "clipping",
    "data": "2026-12-21",
