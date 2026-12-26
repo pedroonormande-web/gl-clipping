@@ -42,3 +42,4 @@ poder360.com.br, cnnbrasil.com.br, folha.uol.com.br, estadao.com.br, oglobo.glob
 - arnewsnoticias.com — AR News — Maceió — descoberto em 2026-12-19 — busca aberta (saúde de Alagoas e HGE, 12/2026)
 - nttv.com.br — Portal NTTV — São Miguel dos Campos — descoberto em 2026-12-20 — busca aberta (lista dos diplomados com Guilherme Lopes, 18/12/2026)
 - sertao142.com.br — Sertão 142 — Delmiro Gouveia/Alto Sertão — descoberto em 2026-12-20 — busca aberta (lista dos deputados eleitos, 2026; veículo listado sem site no Bloco 4)
+- al102.com.br — AL 102 — Maceió — descoberto em 2026-12-26 — Alerta do Google "Assembleia Legislativa de Alagoas" (lei da escolta sancionada por Marcelo Victor, 24/12/2026)
