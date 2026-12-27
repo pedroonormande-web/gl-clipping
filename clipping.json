@@ -1,8 +1,18 @@
 {
  "glm": 1,
- "origem": "Varredura de 26/12/2026",
- "data": "2026-12-26",
+ "origem": "Varredura de 27/12/2026",
+ "data": "2026-12-27",
  "itens": [
+  {
+   "tipo": "clipping",
+   "data": "2026-12-26",
+   "veiculo": "Aqui Acontece",
+   "titulo": "Guilherme Lopes celebra mais uma primavera neste sábado e recebe homenagens em Penedo e em todo o Baixo São Francisco",
+   "link": "https://aquiacontece.com.br/guilherme-lopes-celebra-mais-uma-primavera-neste-sabado-e-recebe-homenagens-em-penedo-e-em-todo-o-baixo-sao-francisco/",
+   "tom": "positivo",
+   "tipo_veiculo": "familia",
+   "resumo": "Nota de aniversário do deputado eleito, com felicitações de amigos e lideranças e reforço do compromisso com Penedo e o Baixo São Francisco (veículo da família)."
+  },
   {
    "tipo": "clipping",
    "data": "2026-12-22",
@@ -52,6 +62,16 @@
    "tom": "neutro",
    "tipo_veiculo": "portal",
    "resumo": "Resultado de vaquejada em União dos Palmares: o vaqueiro Luiz Antônio aparece como 'Rep. Deputado Guilherme Lopes — Penedo-AL' nas categorias Mirim e Jovem (provável representação). Chama-o de 'deputado' sem 'eleito'. Achada pelo Alerta do Google."
+  },
+  {
+   "tipo": "clipping",
+   "data": "2026-12-19",
+   "veiculo": "GazetaWeb – Blog do Edivaldo Júnior",
+   "titulo": "Tudo em família: parentes dividem espaços de poder em Alagoas",
+   "link": "https://www.gazetaweb.com/blogs/edivaldo-junior/tudo-em-familia-parentes-dividem-espacos-de-poder-em-alagoas-966409",
+   "tom": "neutro",
+   "tipo_veiculo": "blog",
+   "resumo": "Coluna sobre famílias que ocupam cargos a partir de 2027 cita Guilherme como filho do prefeito Ronaldo Lopes e neto do ex-prefeito e ex-deputado Hélio Lopes; tom descritivo, mas o enquadramento geral é crítico a clãs políticos."
   },
   {
    "tipo": "clipping",
