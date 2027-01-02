@@ -1,7 +1,7 @@
 {
  "glm": 1,
- "origem": "Varredura de 01/01/2027",
- "data": "2027-01-01",
+ "origem": "Varredura de 02/01/2027",
+ "data": "2027-01-02",
  "itens": [
   {
    "tipo": "clipping",
@@ -382,26 +382,6 @@
    "tom": "positivo",
    "tipo_veiculo": "portal",
    "resumo": "Mesmo veículo que noticiou a recomendação de desaprovação publicou a correção do parecer técnico."
-  },
-  {
-   "tipo": "clipping",
-   "data": "2026-12-02",
-   "veiculo": "BR104",
-   "titulo": "TRE-AL recomenda desaprovação das contas de quatro deputados estaduais eleitos em Alagoas",
-   "link": "https://www.br104.com.br/alagoas/politica/tre-al-area-tecnica-desaprovacao-contas-quatro-deputados-estaduais-eleitos",
-   "tom": "negativo",
-   "tipo_veiculo": "portal",
-   "resumo": "Área técnica do TRE-AL recomendou desaprovar as contas de Guilherme, Cícero Cavalcante, Henrique Chicão e Rose Davino. Parecer opinativo, sem valor de devolução confirmado para Guilherme."
-  },
-  {
-   "tipo": "clipping",
-   "data": "2026-12-02",
-   "veiculo": "Diário Penedense",
-   "titulo": "Contas de campanha de Guilherme Lopes recebem recomendação de desaprovação pelo TRE-AL",
-   "link": "https://diariopenedense.com.br/2026/12/alagoas-contas-de-campanha-de-guilherme-lopes-recebem-recomendacao-de-desaprovacao-pelo-tre-al/",
-   "tom": "negativo",
-   "tipo_veiculo": "portal",
-   "resumo": "Repercute o levantamento do BR104 sobre o parecer técnico do TRE-AL. Ressalta que não é decisão definitiva."
   }
  ]
 }
